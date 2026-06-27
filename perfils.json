@@ -95,5 +95,18 @@
         ],
         "web": "https://elracodart.wordpress.com/",
         "descripcio_web": "A El Racó d'Art fa vídeos fent manualitats i després els penja a la web perquè altra gent també les pugui fer."
+    },
+    "convidat": {
+        "nom": "Convidat",
+        "genere": "persona",
+        "tracte": "crack",
+        "color_preferit": "no especificat",
+        "li_agrada": [],
+        "descripcio": "Perfil genèric per quan algú altre fa servir la IA sense ser el Martí ni la Clàudia.",
+        "permisos": {
+            "pot_xatejar": true,
+            "pot_aprendre": true,
+            "pot_veure_dades_personals": false
+        }
     }
 }
